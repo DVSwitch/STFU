@@ -1,0 +1,12 @@
+/var/log/dvswitch/STFU.log {
+        rotate 7
+        daily
+        compress
+        size 100k
+        nocreate
+        missingok
+        postrotate
+                systemctl reload stfu
+        endscript
+}
+
